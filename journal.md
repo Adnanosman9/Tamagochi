@@ -10,9 +10,15 @@ As I have never made anything like this, I started from following basic guide of
 
 I was building on KiCAD as I am mostly experienced on it and it also gives custom flexibility. 
 
+<img width="662" height="464" alt="image" src="https://github.com/user-attachments/assets/bd384221-a25c-42c9-931c-4d91f4be0a32" />
+
+
 But, KiCAD has problem that every different things need to be added manually and it's not always easy to find the exact footprint of a part. 
 
 So, for this project I moved to EasyEDA pro. 
+
+<img width="822" height="500" alt="image" src="https://github.com/user-attachments/assets/8f0229b5-2ae9-4670-9136-21814a12cdb1" />
+
 
 ---
 
@@ -22,9 +28,14 @@ In EasyEDA pro, I started by adding the parts I need. I added switches, MCU, bat
 
 wired them as they should be on the schematic. 
 
+<img width="817" height="461" alt="image" src="https://github.com/user-attachments/assets/ff42143c-efaf-407a-8cf0-7117ebf85179" />
+
 Moved to PCB and arranged them properly to keep it compact. 
 
 Wired them in 2 layers. 
+
+<img width="557" height="410" alt="image" src="https://github.com/user-attachments/assets/458a9dc7-34d4-4896-9ef7-191780005067" />
+
 
 ---
 
@@ -34,11 +45,16 @@ I just got an idea and thought I am not using AAA battery instead lipo cause the
 
 So I moved to the schematic again, added an on/off switch and a 3xAAA holder case. 
 
+<img width="384" height="469" alt="image" src="https://github.com/user-attachments/assets/1b6cb55f-6819-40e5-bb09-efb3190d8f9a" />
+
 Wired them to the 5v instead BAT+ cause this does not need to be charged. 
 
 Moved to the scematic again, placed and wired the Battery case in the PCB editor. 
 
 But here was an issue. The PCB was too much big. So I moved the Battery holder under the display but it was still too big. 
+
+<img width="377" height="300" alt="image" src="https://github.com/user-attachments/assets/3bcc3e8c-3536-4e82-9106-42605f234711" />
+
 
 ---
 
@@ -50,6 +66,9 @@ So, I decided to use a flexibon ribon bare LCD panel instead a built display.
 
 I used a 30pin HS96 model. 
 
+<img width="299" height="397" alt="image" src="https://github.com/user-attachments/assets/da3c9c73-0ec1-4243-8b91-4d184acb3743" />
+
+
 After many searches and changes, I wired all the 30 pins except NC pins. 
 
 Even doing it on the schemtic was easy. Cause the next part PCB was the reall boss. 
@@ -57,6 +76,9 @@ Even doing it on the schemtic was easy. Cause the next part PCB was the reall bo
 I moved to PCB editor and here I just saw 30 thin pins and it was already looking dangerous. 
 
 Somehow, after hours, I completed the wiring in PCB editor. 
+
+<img width="282" height="221" alt="image" src="https://github.com/user-attachments/assets/e897ffd0-19ec-4a1e-8e6e-cf035d4c5a09" />
+
 
 Did so man changes too to fit everything in the border. 
 
@@ -75,11 +97,17 @@ Took measurements from the PCB.
 
 Makde the middle Case layer that will hold the PCB
 
+<img width="428" height="350" alt="image" src="https://github.com/user-attachments/assets/8af26389-0f45-4efe-9ae3-955b9bbd2f87" />
+
+
 In my mind I had a idea to make 3 layers (Bottom, Case and Top cover)
 
 And by the time I kept realising man mistakes, many changes and did many tweaks and changes in PCB. 
 
 To hold the PCB with the Case, I made a hole in the PCB and a screw hle in the case for M2 screw. 
+
+<img width="711" height="442" alt="image" src="https://github.com/user-attachments/assets/cd726782-c739-4886-aac6-5fbb44ef8e06" />
+
 
 As for now the basic case was done. 
 
@@ -92,6 +120,10 @@ During the design I realised one thing that I will use tactile switches and tact
 So instead of using switch footprint I used 2 pin connector to add switches externally. 
 
 Added them in the Schematic and the PCB. Wired them the same way I would have wired switches. 
+
+<img width="632" height="391" alt="image" src="https://github.com/user-attachments/assets/18de5dc1-7ccb-43b6-a742-b3b93c00d51d" />
+
+<img width="507" height="450" alt="image" src="https://github.com/user-attachments/assets/940f2c59-fbfa-43e2-9841-e26de2fdf7cd" />
 
 After adding these, exported the PCB again as step file and added it in the CAD for visualization. 
 
@@ -107,9 +139,16 @@ So to fit screws I made some screw ears.
 
 I made some pillar kinda ears to keep in as small as I could cause it was already too bulky. 
 
+<img width="427" height="342" alt="image" src="https://github.com/user-attachments/assets/23483850-37ce-44c2-a21b-71b705649da4" />
+
+
 I just realised one thing that I used amaass XT30 connector and this was actually an overkill for a tactile switch. So I moved to jst connectors. 
 
 As I am using JST connector so I moved them on the top instead bottom laer cause It will be a lot easier. 
+
+<img width="417" height="346" alt="image" src="https://github.com/user-attachments/assets/7817d581-e6f0-48b5-93ec-ff68c334a8e6" />
+
+Also shifted to 4pin I2C display instead a LCD glass panel because it is hard to source plus it's risky. 
 
 So for now here it was done. 
 
@@ -123,11 +162,20 @@ As the Case was done so I moved to build the TOP cover.
 
 I attached the display on the top layer. and made cut hole to get the pins through it. 
 
+<img width="432" height="408" alt="image" src="https://github.com/user-attachments/assets/f1e414e8-9151-4f71-96d8-7863f0791e70" />
+
+
 Added 3 holes for the tactile switches. 
+
+<img width="569" height="431" alt="image" src="https://github.com/user-attachments/assets/a068a002-9b64-451d-a29b-780a73457a07" />
+
 
 Mounting the tactile switches under the cover was too hard. So I made a Bridge kind of holder to mount the switches under it. 
 
-Threaded screws through he display and the switch holder to mount it. 
+<img width="754" height="289" alt="image" src="https://github.com/user-attachments/assets/922840c1-450c-48a1-8b8b-7ce7ac983834" />
+
+
+Threaded screws through the display and the switch holder to mount it. 
 
 It was easy for me to think, it is done but the game had a lot to show me. 
 
@@ -137,9 +185,14 @@ It was easy for me to think, it is done but the game had a lot to show me.
 
 Started this time by modifying the switch holder to fit it in the case. 
 
+<img width="945" height="509" alt="image" src="https://github.com/user-attachments/assets/10aead58-f17d-4990-8ffb-a2862d4480da" />
+
+
 The JST connectors i used was a lil bit big. And adding wires on them would make bigger. 
 
 So I changed its footprint to side face connector as side connecting will not add height on them. 
+
+<img width="602" height="365" alt="image" src="https://github.com/user-attachments/assets/ca02f9cc-7263-4dc6-83e4-55e01c20ab14" />
 
 And guess what again had to modify the PCB and export 3d model. 
 
@@ -151,13 +204,17 @@ As I said its a mess.
 
 After adding the 3d model of new PCB again, I made screw holes on the case ears. 
 
-Added the top layer on it and made the same holde on it. 
+<img width="592" height="440" alt="image" src="https://github.com/user-attachments/assets/50bc1d22-a0f3-42c8-a304-16358eda25bc" />
+
+Added the top layer on it and made the same holes on it. 
 
 Added the bottom layer and tried to make the same holes, but here was an issues. 
 
 I don't know what it was. 
 
 So I just redesigned it in sketch. 
+
+<img width="946" height="583" alt="image" src="https://github.com/user-attachments/assets/c5f4049c-db27-4133-b7f6-bb81eb15bbe1" />
 
 Then tried the same way and this time it worked. 
 
