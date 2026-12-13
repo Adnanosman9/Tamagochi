@@ -1,5 +1,7 @@
 # Bloop
 
+<img width="958" height="752" alt="Screenshot 2026-12-13 013059" src="https://github.com/user-attachments/assets/31119178-e22f-4fd3-b8eb-5f705a75926d" />
+
 This is a Tamagotchi like desk pet
 
 ## Summery of Specs:
