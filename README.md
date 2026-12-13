@@ -46,6 +46,11 @@ The enclosure has 2 parts: the bottom case and the top cover.
 
 <img width="741" height="685" alt="image" src="https://github.com/user-attachments/assets/81b85770-d933-46cd-a6ee-c252e62a5043" />
 
+
+### Assembly 
+
+<img width="958" height="752" alt="Screenshot 2026-12-13 013059" src="https://github.com/user-attachments/assets/3eab965b-8475-4ec1-aab1-ed1e2ce38810" />
+
 ## BOM
 
 ### BOM overview
