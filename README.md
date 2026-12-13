@@ -9,6 +9,11 @@ This is a Tamagotchi like desk pet
 - Buzzer: I used a 3pin buzzer.
 - Power: For power it has a AA battery case
 
+## How to use it-
+- Manage all the parts including 3d printed parts and others in the from the BOM
+- Attach all the components as shown in the Assembly CAD file.
+- Push the code into the ESP before adding the battery.
+- Push the code then put the PCB inside the case cause I did not put any USB hole on the case cause wiring another external power source while running via the battery may pass over current, so I did not make any hole on the case.
 
 ## The Board
 
