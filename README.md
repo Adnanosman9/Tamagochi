@@ -46,6 +46,36 @@ The enclosure has 2 parts: the bottom case and the top cover.
 
 <img width="741" height="685" alt="image" src="https://github.com/user-attachments/assets/81b85770-d933-46cd-a6ee-c252e62a5043" />
 
+## BOM
+
+### BOM overview
+
+| Type | Product | Reason | Link | Amount | Price (USD) | Note |
+| :--- | :--- | :--- | :--- | :---: | :---: | :--- |
+| MCU | XIAO ESP 32 C3 | This is the main controller | [Link](https://store.roboticsbd.com/internet-of-things-iot/3612-seeed-studio-xiao-esp32-c3-compact-versatile-risc-v-mcu-board-for-iot-wearables-robotics-bangladesh.html) | 1 | $12.87 | |
+| Display | 2.42" display | Core part for visuals | [Link](https://store.roboticsbd.com/arduino-shield/2922-242-inch-oled-screen-lcd-display-module-128x64-iic-i2c-4pin-white-robotics-bangladesh.html) | 1 | $13.00 | |
+| Buzzer | CSS-0578-SMT-TR package | For alarm | [Link](https://www.daraz.com.bd/products/fashions-5pcs-smd-buzzer-5020-7525-8530-9032-9650-1230-3v-36v-5v-magnetic-fashion-mini-active-passive-piezo-buzzers-loudspeaker-electronic-kit-i563677206.html) | 1 | $13.20 | I could not find any source online that is selling this buzzer in a single piece. I just found this shop and they are selling 5 pcs together |
+| Tactile switches | 4.5x4.5 tactile switch | These are for inputs | [Link](https://www.daraz.com.bd/products/50pcs-45x45-micro-switch-4545-3p-button-momentary-tactile-tact-push-side-3pin-dip-45x45x384345485678910mm-i1577957210-s12658237014.html?) | 3 | $3.00 | |
+| AA Battery case | | Main power source Battery holder | [Link](https://www.daraz.com.bd/products/10pcs-18650-i551055873-s2583953845.html?) | 1 | $6.00 | |
+| Toggle switch | MSS22D18G2 | To turn on/off | [Link](https://www.daraz.com.bd/products/20pcs-toggle-switches-mss-22d18-mss22d18g2-6pin-handle-2mm-6-foot-2-file-to-pull-switch-sliding-power-supply-dc-12v-creek-i356580549.html) | 1 | $2.00 | |
+| Diode | 1N4148W | Flyback diode | [Link](https://www.daraz.com.bd/products/1n4148w-t4-bav21w-t3-sod-123-1n4148ws-bav21ws-sod-323-1n4148wt-sod-523-1n4148-bav21-bav21w-smd-i551034705-s2583783751.html?) | 1 | $2.00 | |
+| NPN transistor | S8050 | To power the buzzer | [Link](https://www.daraz.com.bd/products/100pcs-ss8050-ss8550-sot23-yxsheng-smd-ic-i546201220-s2569809313.html?) | 1 | $2.50 | |
+| **Total** | | | | | **$54.57** | |
+
+- **Total Estimated Cost: $54.57**
+
+---
+
+### Tool summery and inspiration
+
+This is a project I made to go out of current territory and do something fun. 
+
+**Tools I have used**
+
+- [EasyEDA pro](https://pro.easyeda.com/)
+- [Fusion 360](https://www.autodesk.com/products/fusion-360/overview)
+
+
 
 
 
