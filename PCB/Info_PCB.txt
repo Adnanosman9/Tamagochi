@@ -1,0 +1,21 @@
+﻿Project Title: 		tamagochi
+Borard Title: 		Board1
+PCB Title: 		PCB1
+Time: 		2026-12-13 00:34:07
+
+Borard Size: 		2930mil x 2555mil
+Layers: 		Total 22, Copper 2
+
+Devices: 		9
+Footprints: 		9
+Components: 		Total 11,Top Layer 5,Bottom Layer 6
+Pads: 		Total 58, Top Side Table Stick 18,Bottom Side Table Stick 35,Metallized Hole 4, Nonmetallic Hole 1
+Nets: 		Total 12, Unrouted 0
+Test Point: 		Nets Total 12, Has Testpoint Nets 0, Testpoint Coverage 0%
+ 		Total 0, Top Side Testpoints 0, Bottom Side Testpoints 0
+
+Slot Region: 		5
+Vias: 		Total 7, Through Vias 7, Blind Or Buried Vais 0
+CopperAreas: 		2
+Length of Tracks: 		17204.2mil
+
