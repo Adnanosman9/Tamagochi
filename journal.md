@@ -228,6 +228,9 @@ After doing these all I went to check if everything was good.
 
 I just found out that the screws I used to mount the display was overlapping the buzzer from inside. 
 
+<img width="954" height="421" alt="image" src="https://github.com/user-attachments/assets/732f5883-914f-4148-af12-884b272d0688" />
+
+
 Firts I tried to move the display twice. But it was still overlapping. 
 
 So, yeah!!!!!!!!!!!!!!!!!!!!!!!
@@ -240,6 +243,9 @@ Everything was ok till now in the schematic, but later I added a bulk capacitor 
 
 Another mistake was that I added the batteries in Parallel instead of series. So I had to change it too. 
 
+<img width="764" height="459" alt="Screenshot 2026-12-14 004915" src="https://github.com/user-attachments/assets/d1118575-abcd-40fb-ba69-141a0a0376e1" />
+
+
 After all did these modification and electrically the PCB was fine. 
 
 ---
@@ -249,6 +255,10 @@ After all did these modification and electrically the PCB was fine.
 Before exporting them, I cut a hole in front of the  MCU so that I can plug wire if anytime I need. 
 
 I also added some speaker holes so that the buzzer sound can come loud enough. 
+
+
+<img width="474" height="363" alt="Screenshot 2026-12-14 004947" src="https://github.com/user-attachments/assets/a4c63b1d-5b75-4007-b5dd-5992b89eba96" />
+
 
 Exported all these files to push them on Github. 
 
@@ -268,7 +278,13 @@ Damn!!!!!!!!!!
 
 Moved to the PCB editor again and moved the Buzzer to the bottom layer. 
 
+
+
 Guess what! Now I can place the tactile switches directly on the PCB without adding them on an extra holder cause now the top cover is directly on the PCB. 
+So I changed the connectors with actual switches.
+
+<img width="379" height="302" alt="image" src="https://github.com/user-attachments/assets/ed2e465c-30fb-4a25-9b85-5a1bf03d5e0e" />
+
 
 Moving the Buzzer to the bottom layer made me realise I could place all the controller things to the bottom layer keeping the top layer fully free!!!!!!!
 
@@ -286,7 +302,11 @@ During modification I realised that the AAA battery case was too big, so I moved
 
 Connected the AA battery to the BAT+ pin cause it needs to be charged. 
 
+<img width="501" height="296" alt="image" src="https://github.com/user-attachments/assets/83e091bd-aae9-49bb-9585-83a7e69cf757" />
+
 I added all of them in the PCB. 
+
+<img width="554" height="470" alt="image" src="https://github.com/user-attachments/assets/95426a6a-49b3-4cf6-8167-879792740404" />
 
 Here was another issue and it was that the Battery case was taking a long wide space and the display was taking a legthy space. 
 
@@ -300,6 +320,9 @@ So, I searched some other displays. The best possible option for me was HS242 a 
 
 I added this one. It was a 4pin display so it was easy to replace. 
 
+<img width="218" height="242" alt="image" src="https://github.com/user-attachments/assets/4d21c170-08a1-493d-a4da-ab52b989afa7" />
+
+
 I also had to change the ESP32 with another ESP32 model. 
 
 My previous Buzzer did not have any SMD version. 
@@ -309,6 +332,10 @@ So I choosed another SMD buzzer but it had a problem.
 This one was a 3 pin buzzer and with complex wiring. 
 
 I used transistor and diodes to give it enough power to make sound. 
+
+<img width="413" height="329" alt="image" src="https://github.com/user-attachments/assets/09959a3e-20ea-45c4-8062-9caa6c40ffc9" />
+
+
 
 # 11th December: Journal 16 -
 
@@ -320,11 +347,15 @@ Deleted all existing tracks and vias cause many things changed. So rewiring ever
 
 Wired all of them together properly. 
 
+<img width="898" height="764" alt="image" src="https://github.com/user-attachments/assets/45121f9e-3007-42da-a9d0-82c3d7307399" />
+
 Poured copper region and ran DRC
 
 Again it was 0 
 
 BANG!!!!!!!!!
+
+<img width="210" height="435" alt="image" src="https://github.com/user-attachments/assets/3803ff2a-84b8-49be-a5c0-661257f9c3bc" />
 
 Now this time it was all done. 
 
@@ -332,20 +363,67 @@ Now this time it was all done.
 
 After making the PCB I moved to the CAD again. 
 
+<img width="625" height="394" alt="image" src="https://github.com/user-attachments/assets/6d70dad9-ea83-4906-91c6-3e974fd0295a" />
+
 This time I did not do anything too hard. 
 
 I just simply made a top layer. 
 
+<img width="741" height="685" alt="Screenshot 2026-12-13 224532" src="https://github.com/user-attachments/assets/430c7812-85e5-4108-848c-f9193dabc1df" />
+
 Attached this top layer between the PCB and the Display. 
+
+<img width="1024" height="637" alt="image" src="https://github.com/user-attachments/assets/87150141-bbfa-46c7-88a4-1ce82fdbfb0e" />
 
 Attached all these display, Top layer and the PCB together. 
 
 Now made a bottom case just to cover the below parts. It can be avoided too. 
 
-This time I made a enclosure like sandwitch mount. 
+<img width="827" height="637" alt="Screenshot 2026-12-13 224454" src="https://github.com/user-attachments/assets/e2a82583-78f3-4a92-b833-6c34a1202448" />
+
+This time I made an enclosure like a sandwich mount. 
 
 Made corner ears on the 4 corners to put screws. Blended them with the case so that it does not feel sharp edges. 
 
 After many modifications, made a proper assembly. 
 
 And yeah finally, this time it was completed. 
+
+<img width="958" height="752" alt="Screenshot 2026-12-13 013059" src="https://github.com/user-attachments/assets/9be2cf69-b560-430d-8b4c-82428c1f1ce0" />
+
+---
+
+### **Total build time 15h 6m 58s on lapse**
+
+
+## Lapse 
+
+[Lapse 1](https://lapse.hackclub.com/timelapse/Zikn2nAGKPdF)
+
+[Lapse 2](https://lapse.hackclub.com/timelapse/8xqmsuj7BM60)
+
+[Lapse 3](https://lapse.hackclub.com/timelapse/zWk6k9Irla23)
+
+[Lapse 4](https://lapse.hackclub.com/timelapse/aDa9HIUYy-C9)
+
+[Lapse 5](https://lapse.hackclub.com/timelapse/pU0YjS7ql5mi)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
