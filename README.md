@@ -17,6 +17,8 @@ This is a Tamagotchi like desk pet
 - Push the code into the ESP before adding the battery.
 - Push the code then put the PCB inside the case cause I did not put any USB hole on the case cause wiring another external power source while running via the battery may pass over current, so I did not make any hole on the case.
 
+**For power, use a 14500 3.7V lithium-ion battery, not 1.5V.**
+
 ## The Board
 
 The board schematic and PCB were made in EasyEDA Pro. 
