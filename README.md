@@ -79,7 +79,7 @@ The enclosure has 2 parts: the bottom case and the top cover.
 | Physical parts | Locally printed | - | 1 || 10 | 
 | **Total** | | | | | **$69.57** | |
 
-- **Total Estimated Cost: $55.57**
+- **Total Estimated Cost: $69.57**
 
 ---
 
