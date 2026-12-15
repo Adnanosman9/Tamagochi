@@ -75,7 +75,9 @@ The enclosure has 2 parts: the bottom case and the top cover.
 | Toggle switch | MSS22D18G2 | To turn on/off | [Link](https://www.daraz.com.bd/products/20pcs-toggle-switches-mss-22d18-mss22d18g2-6pin-handle-2mm-6-foot-2-file-to-pull-switch-sliding-power-supply-dc-12v-creek-i356580549.html) | 1 | $2.00 | |
 | Diode | 1N4148W | Flyback diode | [Link](https://www.daraz.com.bd/products/1n4148w-t4-bav21w-t3-sod-123-1n4148ws-bav21ws-sod-323-1n4148wt-sod-523-1n4148-bav21-bav21w-smd-i551034705-s2583783751.html?) | 1 | $2.00 | |
 | NPN transistor | S8050 | To power the buzzer | [Link](https://www.daraz.com.bd/products/100pcs-ss8050-ss8550-sot23-yxsheng-smd-ic-i546201220-s2569809313.html?) | 1 | $2.50 | |
-| **Total** | | | | | **$55.57** | |
+| PCB | JLCPCB || https://jlcpcb.com/ | 1 | 4 |
+| Physical parts | Locally printed | - | 1 || 10 | 
+| **Total** | | | | | **$69.57** | |
 
 - **Total Estimated Cost: $55.57**
 
